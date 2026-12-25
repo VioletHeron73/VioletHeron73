@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi all, I'm VioletHeron73 🌊
 
-<!--
-**VioletHeron73/VioletHeron73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative coder. I break things, then fix them.
 
-Here are some ideas to get you started:
+- ⚡ I enjoy reading other people's dotfiles.
+- 📍 Around Adelaide Australia
+- 🔨 Building an open-source library
+- 📚 Learning Dart and TypeScript
+- Enjoys astronomy and open source
+- Always up for a good book recommendation
+- 🌱 Learning Serbian and Russian
+- 📍 Based in Adelaide Australia
+- 🔭 Currently building a Rust rewrite of something
+- Rust & WebAssembly
+- Python & FastAPI
+- Rust
+- Dart
+- OCaml
+- Python & PyTorch
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Thanks for stopping by!_
